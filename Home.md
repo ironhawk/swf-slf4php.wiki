@@ -1,5 +1,4 @@
-# IMPORTANT NOTE!
-**This documentation section is under development...** I will add more and more topics in the near future
+> **This documentation section is under development...** I will add more and more topics in the near future
 
 # Basic usage
 
